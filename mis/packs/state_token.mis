@@ -1,0 +1,176 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Letter-hash + EMBED gates 3..=6 · settlement clrty-1 / chain 1202
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Title: CLRTY MIS Program Library · StateToken
+
+module ClrtyMisProgramLibraryStateToken {
+
+  embed gates 3..=6 {
+    context: "StateToken pack on MIS domain mis_program_library — CLRTY-1";
+    ai: "Index via mis_code_index + moniversive_invariant_static_ML";
+    execution: "assert_pack; assert_each; settle_clrty1";
+    capital: "Settlement clrty-1 / chain 1202 · Creator Chandler William Ferguson";
+  }
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant embed_gates_present: embed_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant pack_state_token_bound: pack_bound == true;
+  invariant catalog_backlink: mis_catalog_bound == true;
+
+  invariant state_token_001: state_token_001_bound == true;
+  invariant state_token_002: state_token_002_bound == true;
+  invariant state_token_003: state_token_003_bound == true;
+  invariant state_token_004: state_token_004_bound == true;
+  invariant state_token_005: state_token_005_bound == true;
+  invariant state_token_006: state_token_006_bound == true;
+  invariant state_token_007: state_token_007_bound == true;
+  invariant state_token_008: state_token_008_bound == true;
+  invariant state_token_009: state_token_009_bound == true;
+  invariant state_token_010: state_token_010_bound == true;
+  invariant state_token_011: state_token_011_bound == true;
+  invariant state_token_012: state_token_012_bound == true;
+  invariant state_token_013: state_token_013_bound == true;
+  invariant state_token_014: state_token_014_bound == true;
+  invariant state_token_015: state_token_015_bound == true;
+  invariant state_token_016: state_token_016_bound == true;
+  invariant state_token_017: state_token_017_bound == true;
+  invariant state_token_018: state_token_018_bound == true;
+  invariant state_token_019: state_token_019_bound == true;
+  invariant state_token_020: state_token_020_bound == true;
+
+  outcome assert_pack(payload: Bytes) {
+    require payload != @0;
+    constraint pack_bound == true;
+  }
+
+  outcome settle_clrty1(intent: Bytes) {
+    require intent != @0;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_001(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_001_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_002(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_002_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_003(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_003_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_004(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_004_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_005(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_005_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_006(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_006_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_007(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_007_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_008(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_008_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_009(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_009_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_010(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_010_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_011(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_011_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_012(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_012_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_013(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_013_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_014(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_014_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_015(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_015_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_016(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_016_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_017(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_017_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_018(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_018_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_019(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_019_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_state_token_020(payload: Bytes) {
+    require payload != @0;
+    constraint state_token_020_bound == true;
+    constraint chain_id == 1202;
+  }
+
+}

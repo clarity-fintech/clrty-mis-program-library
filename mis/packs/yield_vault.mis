@@ -1,0 +1,176 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Letter-hash + EMBED gates 3..=6 · settlement clrty-1 / chain 1202
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Title: CLRTY MIS Program Library · YieldVault
+
+module ClrtyMisProgramLibraryYieldVault {
+
+  embed gates 3..=6 {
+    context: "YieldVault pack on MIS domain mis_program_library — CLRTY-1";
+    ai: "Index via mis_code_index + moniversive_invariant_static_ML";
+    execution: "assert_pack; assert_each; settle_clrty1";
+    capital: "Settlement clrty-1 / chain 1202 · Creator Chandler William Ferguson";
+  }
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant embed_gates_present: embed_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant pack_yield_vault_bound: pack_bound == true;
+  invariant catalog_backlink: mis_catalog_bound == true;
+
+  invariant yield_vault_061: yield_vault_061_bound == true;
+  invariant yield_vault_062: yield_vault_062_bound == true;
+  invariant yield_vault_063: yield_vault_063_bound == true;
+  invariant yield_vault_064: yield_vault_064_bound == true;
+  invariant yield_vault_065: yield_vault_065_bound == true;
+  invariant yield_vault_066: yield_vault_066_bound == true;
+  invariant yield_vault_067: yield_vault_067_bound == true;
+  invariant yield_vault_068: yield_vault_068_bound == true;
+  invariant yield_vault_069: yield_vault_069_bound == true;
+  invariant yield_vault_070: yield_vault_070_bound == true;
+  invariant yield_vault_071: yield_vault_071_bound == true;
+  invariant yield_vault_072: yield_vault_072_bound == true;
+  invariant yield_vault_073: yield_vault_073_bound == true;
+  invariant yield_vault_074: yield_vault_074_bound == true;
+  invariant yield_vault_075: yield_vault_075_bound == true;
+  invariant yield_vault_076: yield_vault_076_bound == true;
+  invariant yield_vault_077: yield_vault_077_bound == true;
+  invariant yield_vault_078: yield_vault_078_bound == true;
+  invariant yield_vault_079: yield_vault_079_bound == true;
+  invariant yield_vault_080: yield_vault_080_bound == true;
+
+  outcome assert_pack(payload: Bytes) {
+    require payload != @0;
+    constraint pack_bound == true;
+  }
+
+  outcome settle_clrty1(intent: Bytes) {
+    require intent != @0;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_061(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_061_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_062(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_062_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_063(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_063_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_064(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_064_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_065(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_065_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_066(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_066_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_067(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_067_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_068(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_068_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_069(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_069_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_070(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_070_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_071(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_071_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_072(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_072_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_073(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_073_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_074(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_074_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_075(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_075_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_076(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_076_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_077(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_077_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_078(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_078_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_079(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_079_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_yield_vault_080(payload: Bytes) {
+    require payload != @0;
+    constraint yield_vault_080_bound == true;
+    constraint chain_id == 1202;
+  }
+
+}
